@@ -4,10 +4,12 @@
 
 **Focus:** Kubernetes GPU scheduling · MIG and GPU sharing · GPU defragmentation · KV cache offloading · MoE serving
 
-## Publication
+## Publications
 
 - **Two-Stage Expert Offloading for Domain-Aware MoE Inference**<br>
   **Hangyeol Kim**, Honguk Woo, Younghwan Kim. *IEEE Access*, vol. 14, pp. 33610–33624, 2026. [doi:10.1109/ACCESS.2026.3665697](https://doi.org/10.1109/ACCESS.2026.3665697)
+- **Embedded Core-Based Machine Learning Design for Baseboard Management Controller**<br>
+  **Hangyeol Kim**, Jaehoon An, Younghwan Kim. *Advances in Computer Science and Ubiquitous Computing (CUTECSA 2023)*, Springer LNEE, pp. 383–388, 2024. [doi:10.1007/978-981-97-2447-5_60](https://doi.org/10.1007/978-981-97-2447-5_60)
 
 ## Research and measurements
 
