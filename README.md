@@ -4,6 +4,8 @@
 
 **Focus:** Kubernetes GPU scheduling · MIG and GPU sharing · GPU defragmentation · KV cache offloading · MoE serving
 
+[Google Scholar](https://scholar.google.com/citations?user=6B9n5Q0AAAAJ)
+
 ## Publications
 
 - **Two-Stage Expert Offloading for Domain-Aware MoE Inference**<br>
